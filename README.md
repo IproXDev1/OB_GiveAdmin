@@ -155,7 +155,7 @@ The resource is provided without warranty. Server owners are responsible for its
 
 Developed by Oblivion Studio.
 
-Maintained by IproXDev.
+Maintained by IproXDev / VantraX.
 
 Built with the assistance of Claude AI.
 
